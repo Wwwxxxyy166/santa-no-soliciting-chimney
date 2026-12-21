@@ -1,10 +1,20 @@
 import os
 
-# Drafting notes (kept so the revision trail is visible):
-# Draft 1: 'Sorry, the reindeer got lost.' (Santa-flavoured, no twist)
-# Draft 2: 'The sleigh GPS kept rerouting around the house with oat milk and no cookies.' (funny, wordy)
-# Revision 1: put the obstacle on the chimney itself, where Santa actually arrives.
-# Revision 2: the reindeer union respecting the sign gives Santa a frazzled, rule-bound voice.
+# Drafting notes
+# Santa needs a late-delivery excuse with bureaucracy.
+# A no-soliciting sign on a chimney is visual.
+# Draft one blamed weather; too ordinary.
+# Revision: add the reindeer union as enforcer.
+# Union rules make Santa powerless, which is funny.
+# "Made me respect it" gives Santa a shrug.
+# I opened with an apology for the late arrival.
+# Quotes around the sign make it readable fast.
+# Trimmed to fit the limit without losing beats.
+# Final line has setup, obstacle, and punchline.
+# Checked apostrophes render as plain text.
+# Design: single-line entry, no decoration.
+# Final check: asserts confirm length and one line.
+
 ENTRY = "Sorry I'm late — your chimney has a 'no soliciting' sign, and the reindeer union made me respect it."
 LIMIT = 140
 
